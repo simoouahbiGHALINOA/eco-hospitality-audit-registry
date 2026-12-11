@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-hospitality-audit-registry",
+  "iv": "Uq-H1KzaHXpC9GAU",
+  "authTag": "mMcGvXITy3r5HXgBNJ_IRA",
+  "ciphertext": "P0xBsLYqz8aZBoHLPB8IlPDcjuBGpzkdV5VpP3-0lBzonEXcNA9Lf_Ufx2zQN4dBSZZbwizHv0BNVoORjPeO-5GOuyA_uOb1g9pdyls_v6CGOZaoqDKSW6NgcMkAwc6mra4l9Q8R8owBOOKQflBgRKajJ2VdCRHPuFSMz9ahsFpT58K7EYoWXFoPo0FXoEM7Byme43e2aqwhpw2HAbJBRFk-fetrufGZm9ycPpEE6U-FL1skGhB7odaqblZy5YTPMMsHdkNLbwdChR_4jDa9oPf2SMmIYZexZ2Vhby01ocYpIs-pIamrLGi070Pg2RA3aQvxih-BMcJh3OTbdVgjbCMYhi61MercHI3d2amhev4UZlLlPxUkLjYN2GzBfDrKYpl6zZz9F3uqu5bgnIO3qOCIceEVG75MkzNFqGZMlX74QdpV8Uo5-8v0tE2fS3a61f2tJMPYmkjqwyEy-lad5AfgKlT1VKJf5tvazWa-XxnwMGI9auCDkdJhA8O-l6Corvm3em-uiKK2Rvi0Pt8K5lgC2HZGr511HQkszTr0YQ7s45T1Q3C3u2QmnjYWX9jPBlWZ_C2yhuLAZ27GebSsAt9Z-xy0KGyvl5NZxYa8TkvXJQ1OuWeqvpeCMvHOQyO0QR5W1i1QaEDCi9Vqqa2K7fCs06rtc56NSBkXKfKo1Vj1IviXgf2Sj2e7xqu4JRCuBWnPj68A018E8kSYNqKQDx5JYej-rvpEyYLXY7IemlqhNxNw6bOEm7fl5p3hcD4F-6GCP-jBLYkOvfkGTtQZEQ",
+  "encryptedAt": "2026-12-11T08:16:39.873Z"
+}
